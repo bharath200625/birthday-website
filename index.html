@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Chandana 💗</title>
+    <link rel="stylesheet" href="kl.css">
+</head>
+
+<body>
+
+    <!-- Floating background hearts -->
+    <div class="hearts" id="hearts"></div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="paa.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+        🎵 Music Off
+    </button>
+
+    <!-- PASSWORD SCREEN -->
+    <section class="screen active" id="passwordScreen">
+        <div class="glass-card">
+            <div class="big-heart">💗</div>
+            <p class="small-heading">A LITTLE SURPRISE FOR YOU</p>
+            <h1>Hey Chandana!</h1>
+            <p class="description">
+                Someone has prepared a little world full of love and memories just for you.
+            </p>
+
+            <div class="lock">🔐</div>
+            <h3>Enter Your Secret Passcode</h3>
+
+            <input type="password" id="passcode" placeholder="Enter passcode" maxlength="20">
+
+            <p class="error" id="error"></p>
+
+            <button class="main-btn" onclick="unlock()">
+                Unlock My Surprise 💌
+            </button>
+
+            <p class="hint">A little secret between us ❤️</p>
+        </div>
+    </section>
+
+    <!-- SLIDE 1: WELCOME -->
+    <section class="screen" id="slide1">
+        <div class="slide-card">
+            <p class="small-heading">TODAY IS ALL ABOUT YOU</p>
+            <div class="big-heart">💗</div>
+            <h1>Happy Birthday</h1>
+            <h2 class="pink-name">Chandana</h2>
+
+            <p class="description">
+                To the girl who makes ordinary moments feel extraordinary... Today is your day, and I want to make it as beautiful as you are.
+            </p>
+
+            <div class="decoration">🌷 ✨ 🦋 🌸</div>
+            <p class="signature">Made with endless love ❤️</p>
+        </div>
+    </section>
+
+    <!-- SLIDE 2: LOVE LETTER -->
+    <section class="screen" id="slide2">
+        <div class="slide-card">
+            <p class="small-heading">A LETTER FROM MY HEART</p>
+            <h1>Dear Chandana 💌</h1>
+
+            <div class="envelope" id="envelope" onclick="openLetter()">
+                <div class="letter">
+                    <h3>My Dearest Chandana,</h3>
+                    <p>
+                        You are one of the most beautiful parts of my life. Your smile makes my days brighter, and your happiness means more to me than words can explain.<br><br>Enjoy your day with great friends.<br><br> May all dreams come true.<br>                        <br>Sorry for everything what i done to you, i didn't do it on purpose, but i know it hurts you more sorry.<br> <br>I know this message not solve all the problem but i am really sorry for that.<br><br>But i will be there always
+                        for you
+                    </p>
+                    <p>
+                        I may not always find the perfect words, but I hope you always know how special you are to me.
+                    </p>
+                    <p>Forever wishing you happiness. ❤️</p>
+                    <p class="signature">With love, always 💗</p>
+                </div>
+                <div class="envelope-front">
+                    <span>💌</span>
+                    <p>Tap to open your letter</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 3: PHOTO MEMORIES -->
+    <section class="screen" id="slide3">
+        <div class="slide-card">
+            <p class="small-heading">LITTLE MOMENTS, BIG MEMORIES</p>
+            <h1>Our Memories 📸</h1>
+
+            <p class="description">
+                Every picture holds a beautiful memory. Upload your favourite photos here.
+            </p>
+
+            <label class="upload-btn">
+                📷 Upload Your Photos
+                <input
+                    type="file"
+                    id="photoUpload"
+                    accept="image/*"
+                    multiple
+                    hidden
+                >
+            </label>
+
+            <div class="photo-grid" id="photoGrid">
+                <div class="photo-card">
+                    <img src="IMG_2963.JPG" alt="Chandana"> 🥹 you are not just a part of my life, you are one of the most beautiful reasons behind my happiness. ❤️ 🌸
+                </div>
+                <div class="photo-card">
+                    <img src="IMG_2964.JPG" alt="Chandana"> 🦋 Your smile is my favourite sight, and your happiness is my biggest wish. 💗
+                </div>
+                <div class="photo-card">
+                    <img src="IMG_2965.JPG" alt="Chandana"> 🌸 Even the smallest moments with you become precious memories that I want to keep forever. 🫶
+                </div>
+                <div class="photo-card">
+                    <img src="IMG_2966.JPG" alt="Chandana"> 💌 I may not be perfect with words, but my heart has a thousand reasons to feel lucky to have you. 🥰
+
+
+                </div>
+                <div class="photo-card">
+                    <img src="IMG_2967.JPG" alt="Chandana">✨ May all your dreams come true, may your days be filled with love, and may you never lose that beautiful smile. 🌷
+                </div>
+                <div class="photo-card">
+                    <img src="IMG_2968.JPG" alt="Chandana"> 🎂 Happy Birthday, Chandana! You will always have a special place in my heart. I love you endlessly! ❤️‍🩹💕
+
+
+
+                </div>
+            </div>
+
+            <p class="hint">
+                You can upload multiple photos from your device.
+            </p>
+        </div>
+    </section>
+
+    <!-- SLIDE 4: PERSONAL MESSAGES -->
+    <section class="screen" id="slide4">
+        <div class="slide-card">
+            <p class="small-heading">THINGS I WANT YOU TO KNOW</p>
+            <h1>For You, Chandana ❤️</h1>
+
+            <div class="message-box">
+                <div class="message-icon">🌸</div>
+                <h2>You are special</h2>
+                <p>
+                    Never forget how wonderful you are. You deserve all the happiness this world has to offer.
+                </p>
+            </div>
+
+            <div class="message-box">
+                <div class="message-icon">🦋</div>
+                <h2>Keep smiling</h2>
+                <p>
+                    Your smile has a magic of its own. I hope life gives you countless reasons to smile every day.
+                </p>
+            </div>
+
+            <div class="message-box">
+                <div class="message-icon">💗</div>
+                <h2>Thank you</h2>
+                <p>
+                    Thank you for being you, for the memories, the laughter and all the little moments that make life beautiful.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 5: BIRTHDAY WISHES -->
+    <section class="screen" id="slide5">
+        <div class="slide-card">
+            <p class="small-heading">A WISH FROM MY HEART</p>
+            <div class="big-heart">💖</div>
+            <h1>My Wish For You</h1>
+
+            <p class="description">
+                May every dream you carry in your heart find its way into reality. May you always have the courage to chase what makes you happy. May your life be filled with good people, beautiful opportunities, endless laughter and unforgettable memories. And most
+                importantly, never stop being the wonderful person you are.
+            </p>
+
+            <h2 class="pink-name">
+                You deserve the whole universe! ✨
+            </h2>
+        </div>
+    </section>
+
+    <!-- SLIDE 6: FINAL SURPRISE -->
+    <section class="screen" id="slide6">
+        <div class="slide-card final-card">
+            <p class="small-heading">THE BIGGEST SURPRISE</p>
+
+            <h1>Happy Birthday!</h1>
+            <h2 class="pink-name">Chandana 💗</h2>
+
+            <div class="cake" id="cake">🎂</div>
+
+            <p class="description">
+                Here's to another year of beautiful dreams, magical memories and endless happiness. Keep shining, keep smiling and keep being you.
+            </p>
+
+            <button class="main-btn" onclick="celebrate()">
+                🎉 Make a Wish!
+            </button>
+
+            <h2 id="finalMessage" class="final-message">
+                You are loved more than you know! ❤️
+            </h2>
+
+            <canvas id="confetti"></canvas>
+        </div>
+    </section>
+
+    <!-- NAVIGATION -->
+    <nav class="navigation" id="navigation">
+        <button onclick="previousSlide()">❮ Back</button>
+        <span id="slideCounter">1 / 6</span>
+        <button onclick="nextSlide()">Next ❯</button>
+    </nav>
+
+    <script src="hl.js"></script>
+</body>
+
+</html>
