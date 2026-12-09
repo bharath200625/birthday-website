@@ -6,7 +6,7 @@
 const SECRET_PASSCODE = "14-12-2008";
 
 let currentSlide = 1;
-const totalSlides = 6;
+const totalSlides = 7;
 
 // =====================================
 // PASSWORD UNLOCK
@@ -276,6 +276,20 @@ for (let i = 0; i < 25; i++) {
 
     heartsContainer.appendChild(heart);
 }
+
+// SORRY SLIDE FINAL MESSAGE
+
+function showSorryMessage() {
+    const message = document.getElementById("sorryFinalMessage");
+
+    message.textContent =
+        "No matter what happens, I will always wish for your happiness. You deserve love, respect and endless smiles. I'm truly sorry PAA,Mituu PAA.🫶";
+
+    message.style.animation = "none";
+    void message.offsetWidth;
+    message.style.animation = "sorryFade 1s ease";
+}
+
 
 // =====================================
 // FINAL BIRTHDAY CONFETTI
