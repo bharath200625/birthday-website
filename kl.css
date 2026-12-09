@@ -457,6 +457,68 @@ button,
 }
 
 
+/* SLIDE 7 - SORRY */
+
+.sorry-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.sorry-heart {
+    font-size: 65px;
+    margin: 20px 0;
+    animation: sorryBeat 1.5s infinite;
+}
+
+.sorry-message {
+    background: linear-gradient( 135deg, #fff0f5, #ffe0ec, #fff5fa);
+    padding: 22px;
+    border-radius: 22px;
+    margin: 20px 0;
+    box-shadow: 0 5px 20px rgba(255, 80, 150, 0.12);
+}
+
+.sorry-message p {
+    color: #85405f;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.sorry-message h2 {
+    margin-top: 20px;
+}
+
+#sorryFinalMessage {
+    color: #e84393;
+    font-size: 21px;
+    margin-top: 20px;
+    line-height: 1.6;
+    animation: sorryFade 1s ease;
+}
+
+@keyframes sorryBeat {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes sorryFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
 /* ==============================
    FINAL BIRTHDAY SCREEN
 ============================== */
